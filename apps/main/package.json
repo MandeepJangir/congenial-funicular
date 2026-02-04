@@ -1,0 +1,17 @@
+{
+  "name": "royal-elegance-main",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "electron .",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "electron": "^30.0.9"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

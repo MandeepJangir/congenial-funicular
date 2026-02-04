@@ -1,0 +1,16 @@
+{
+  "name": "royal-elegance-jewelry-billing",
+  "private": true,
+  "workspaces": [
+    "apps/main",
+    "apps/preload",
+    "apps/renderer"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/main",
+    "dev:renderer": "npm run dev -w apps/renderer",
+    "dev:main": "npm run dev -w apps/main",
+    "build": "npm run build -w apps/renderer && npm run build -w apps/main",
+    "lint": "npm run lint -w apps/renderer"
+  }
+}
